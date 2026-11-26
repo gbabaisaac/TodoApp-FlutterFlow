@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Todo User Profile",
+  "description": "Schema for a user profile document stored by the Todo application.",
+  "type": "object",
+  "required": ["uid", "email", "displayName", "createdAt"],
+  "properties": {
+    "uid": {"type": "string", "minLength": 1},
+    "email": {"type": "string", "format": "email"},
+    "displayName": {"type": "string", "minLength": 1},
+    "hometown": {"type": "string"},
+    "createdAt": {"type": "string", "format": "date-time"}
+  },
+  "additionalProperties": false
+}

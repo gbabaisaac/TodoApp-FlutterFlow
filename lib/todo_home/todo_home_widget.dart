@@ -525,7 +525,7 @@ class _TodoHomeWidgetState extends State<TodoHomeWidget> {
               onPressed: () async {
                 context.pushNamed(AddTaskPageWidget.routeName);
               },
-              text: 'Add Task\n',
+              text: 'Add New Task',
               options: FFButtonOptions(
                 height: 40.0,
                 padding: EdgeInsetsDirectional.fromSTEB(16.0, 0.0, 16.0, 0.0),
